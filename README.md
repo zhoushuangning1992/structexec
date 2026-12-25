@@ -4,7 +4,7 @@ StructExec：结构分析可执行评测基准
 
 **Can an AI model turn a structural engineering problem into a program that works across different cases?** StructExec v0.1.0 covers spatial truss analysis and structural decision-making in 24 tasks across six areas: modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and design.
 
-[Download v0.1.0](https://github.com/zhoushuangning1992/structexec/releases/tag/v0.1.0) · [L1 task](A-L1/task.md) · [L4 task](C-L4/task.md) · [Quick start](#quick-start--快速运行) · [Evaluation environment](ENVIRONMENT.md) · [Pilot results](TECHNICAL-REPORT.md)
+[Download v0.1.0](https://github.com/zhoushuangning1992/structexec/releases/tag/v0.1.0) · [L1 task](A-L1/task.md) · [L4 task](C-L4/task.md) · [Quick start](#quick-start--快速运行) · [Evaluation protocol](EVALUATION-PROTOCOL.md) · [Pilot results](TECHNICAL-REPORT.md)
 
 ## Task gallery · 题目示例
 
