@@ -8,6 +8,14 @@ StructExec：结构工程可执行评测基准
 
 ## One task at a glance · 一道题看懂
 
+![Two candidate space frame geometries from A-L1, with fixed control nodes and probe forces](assets/a-l1-space-frame.png)
+
+**A-L1 · Reconstruct a space frame.** The three fixed control nodes are known, but the coordinates of nodes 3–5 are missing. Distances locate each missing node on either side of the control plane. The figure shows two of the geometric possibilities. The task asks which assemblies fit measured displacements under a probe load, then which beam ends see the largest bending moment under a separate service load. The drawing connects node centers for clarity. The task also models rigid offsets and connection flexibility.
+
+**A-L1 · 用不完整的测量记录复核空间梁架。** 已知三个固定节点，另外三个节点各有两个可能位置。图中画出两种候选几何。给结构施加试探荷载后，要用实测位移筛出相容的装配，再换一个使用工况找出弯矩最大的梁端。[查看题面](A-L1/task.md) · [公开输入](A-L1/input.json)
+
+### Another example · 调平设计
+
 In the public **F-L3** example, an actuator starts at setting 4. It has six seconds to reach a target, but only learns at second 3 whether the target is 1 or 9. Choose the smallest rated speed that can handle either outcome. The program must also report feasible settings at specified times. For this public input, one optimal plan is to reach setting 5 at second 3, then move at speed 4/3 toward the announced target.
 
 ```mermaid
