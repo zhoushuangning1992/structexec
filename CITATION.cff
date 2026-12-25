@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "StructExec: An Executable Benchmark for Spatial Bar Structures"
+version: 0.1.0
+date-released: 2026-12-24
+authors:
+  - family-names: Zhou
+    given-names: Shuangning
+repository-code: "https://github.com/zhoushuangning1992/structexec"
+url: "https://github.com/zhoushuangning1992/structexec/releases/tag/v0.1.0"
+license: CC-BY-4.0
+keywords:
+  - benchmark
+  - structural engineering
+  - spatial bar structures
+  - executable evaluation

@@ -1,12 +1,9 @@
-# StructExec
+# 空间杆系可执行评测 · v0.1.0
+# Executable Benchmark for Spatial Bar Structures
 
-An executable benchmark for spatial bar structures
+首版包含 24 道中文程序题，分为几何建模、静力施工、非线性稳定、动力、反演和设计六个方向，每方向四道。每个题目目录含题面和一个公开输入。请先阅读 [统一运行协议](ENVIRONMENT.md) 和 [首测技术报告](TECHNICAL-REPORT.md)。
 
-首版包含 24 道可执行程序题，分为几何建模、静力施工、非线性稳定、动力、反演和设计六个方向，每方向四道。每个题目目录含题面和一个公开输入。请先阅读 [统一运行协议](ENVIRONMENT.md) 和 [首测技术报告](TECHNICAL-REPORT.md)。
-
-This release contains 24 executable tasks for spatial bar structures. The six areas are spatial modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and engineering design. Each task directory includes a specification and one public input. The current levels were calibrated during development.
-
-题面语言 / Task specifications: Chinese (v0.1.0).
+This release contains 24 executable tasks in Chinese. The six areas are spatial modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and engineering design. Each task directory includes a specification and one public input. The current levels were calibrated during development.
 
 ## 跑通公开样例 · Run the public example
 
@@ -36,4 +33,10 @@ The candidate submits a Python program, receives one execution trace on the publ
 
 `baseline.json` 含每题首稿、终稿、得分、模型标识和执行计数。发布版本 v0.1.0 对应内部开发卷 v9。引用时请注明版本。扩展题集宜与本版 24 题分别报告。
 
-`baseline.json` provides per-task scores and call counts. Cite StructExec, release v0.1.0 when using this artifact.
+`baseline.json` provides per-task scores and call counts. Cite the release version v0.1.0 when using this artifact.
+
+## License
+
+The benchmark questions, documentation, and baseline data are released under
+[CC BY 4.0](LICENSE-DATA). The scoring and example code are released under the
+[MIT License](LICENSE-CODE).
