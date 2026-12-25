@@ -4,7 +4,7 @@ StructExec：结构分析可执行评测基准
 
 **Can an AI model turn a structural engineering problem into a program that works across different cases?** StructExec v0.1.0 covers spatial truss analysis and structural decision-making in 24 tasks across six areas: modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and design.
 
-[Download v0.1.0](https://github.com/zhoushuangning1992/structexec/releases/tag/v0.1.0) · [Public task](F-L3/task.md) · [Quick start](#quick-start--快速开始) · [Evaluation environment](ENVIRONMENT.md) · [Pilot results](TECHNICAL-REPORT.md)
+[Download v0.1.0](https://github.com/zhoushuangning1992/structexec/releases/tag/v0.1.0) · [L1 task](A-L1/task.md) · [L4 task](C-L4/task.md) · [Quick start](#quick-start--快速运行) · [Evaluation environment](ENVIRONMENT.md) · [Pilot results](TECHNICAL-REPORT.md)
 
 ## Task gallery · 题目示例
 
@@ -25,9 +25,9 @@ StructExec：结构分析可执行评测基准
 
 ## Why this benchmark matters · 评测意义
 
-Engineering workflows need results that can be recomputed when loads, inputs, or constraints change. StructExec runs the submitted Python program on separate cases and checks its outputs. It reports first and final submissions, so researchers can see both initial reliability and what a model repairs after one public run. In the F-L3 pilot, models could find the correct minimum speed and still omit feasible settings. That difference matters when the output is used to choose an engineering action.
+Engineering workflows need results that can be recomputed when loads, inputs, or constraints change. StructExec runs the submitted Python program on separate cases and checks its outputs. It reports first and final submissions, so researchers can see both initial reliability and what a model repairs after one public run. In the pilot, models could identify a critical numerical quantity while missing part of the required solution set. That difference matters when the output is used to choose an engineering action.
 
-工程分析经常需要随着荷载、输入和约束变化重新计算。StructExec 在独立工况下运行模型提交的程序，并记录首稿以及模型根据一次公开运行反馈修改后的终稿。首测中，模型有时能算对最低速率，却漏掉可行设置。这类漏解会影响后续可选的方案，也说明了为什么要同时评估数值结果和解集完整性。
+工程分析经常需要随着荷载、输入和约束变化重新计算。StructExec 在独立工况下运行模型提交的程序，并记录首稿以及模型根据一次公开运行反馈修改后的终稿。首测中，模型有时能识别关键数值，却漏掉部分要求的解集。这类漏解会影响后续可选的方案，也说明了为什么要同时评估数值结果和解集完整性。
 
 ## Quick start · 快速运行
 
