@@ -1,4 +1,4 @@
-# StructExec v0.1.0 Evaluation Protocol
+# StructExec v1.0.0 Evaluation Protocol
 
 The frozen release contains 24 tasks, one public input per task, and one
 optional private case bank held by the evaluator.

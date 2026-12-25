@@ -2,9 +2,9 @@
 
 StructExec：结构分析可执行评测基准
 
-**Can an AI model turn a structural engineering problem into a program that works across different cases?** StructExec v0.1.0 covers spatial truss analysis and structural decision-making in 24 tasks across six areas: modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and design.
+**Can an AI model turn a structural engineering problem into a program that works across different cases?** StructExec v1.0.0 covers spatial truss analysis and structural decision-making in 24 tasks across six areas: modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and design.
 
-[Download v0.1.0](https://github.com/zhoushuangning1992/structexec/releases/tag/v0.1.0) · [L1 task](A-L1/task.md) · [L4 task](C-L4/task.md) · [Quick start](#quick-start--快速运行) · [Evaluation protocol](EVALUATION-PROTOCOL.md) · [Pilot results](TECHNICAL-REPORT.md)
+[Download v1.0.0](https://github.com/zhoushuangning1992/structexec/releases/tag/v1.0.0) · [L1 task](A-L1/task.md) · [L4 task](C-L4/task.md) · [Quick start](#quick-start--快速运行) · [Evaluation protocol](EVALUATION-PROTOCOL.md) · [Pilot results](TECHNICAL-REPORT.md)
 
 ## Task gallery · 题目示例
 
@@ -55,9 +55,9 @@ The candidate submits a Python program, receives one execution trace on the publ
 
 ## Baselines and citation · 基线与引用
 
-`baseline.json` 含每题首稿、终稿、得分、模型标识和执行计数。发布版本 v0.1.0 对应内部开发卷 v9。引用时请注明版本。扩展题集宜与本版 24 题分别报告。
+`baseline.json` 含每题首稿、终稿、得分、模型标识和执行计数。发布版本 v1.0.0 对应内部开发卷 v9。引用时请注明版本。扩展题集宜与本版 24 题分别报告。
 
-`baseline.json` provides per-task scores and call counts. Cite the release version v0.1.0 when using this artifact.
+`baseline.json` provides per-task scores and call counts. Cite the release version v1.0.0 when using this artifact.
 
 ## License
 

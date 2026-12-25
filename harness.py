@@ -20,7 +20,7 @@ from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-PROTOCOL = "structexec-v0.1.0"
+PROTOCOL = "structexec-v1.0.0"
 
 
 def digest(path: Path) -> str:

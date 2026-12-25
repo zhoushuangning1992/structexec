@@ -1,5 +1,5 @@
 {
-  "protocol": "structexec-v0.1.0",
+  "protocol": "structexec-v1.0.0",
   "task_count": 24,
   "tasks": [
     {
