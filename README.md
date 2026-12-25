@@ -2,13 +2,34 @@
 
 StructExec：结构工程可执行评测基准
 
-首版范围为面向空间桁架分析与结构决策的可执行评测。
+**Can an AI model turn a structural engineering problem into a program that works across different cases?** StructExec v0.1.0 covers spatial truss analysis and structural decision-making in 24 tasks across six areas: modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and design.
 
-首版包含 24 道中文程序题，分为几何建模、静力施工、非线性稳定、动力、反演和设计六个方向，每方向四道。每个题目目录含题面和一个公开输入。请先阅读 [统一运行协议](ENVIRONMENT.md) 和 [首测技术报告](TECHNICAL-REPORT.md)。
+[Download v0.1.0](https://github.com/zhoushuangning1992/structexec/releases/tag/v0.1.0) · [Public task](F-L3/task.md) · [Quick start](#quick-start--快速开始) · [Evaluation environment](ENVIRONMENT.md) · [Pilot results](TECHNICAL-REPORT.md)
 
-This release contains 24 executable tasks for spatial truss analysis and structural decision-making. The six areas are spatial modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and engineering design. Each task directory includes a specification and one public input. The current levels were calibrated during development.
+## One task at a glance · 一道题看懂
 
-## 跑通公开样例 · Run the public example
+In the public **F-L3** example, an actuator starts at setting 4. It has six seconds to reach a target, but only learns at second 3 whether the target is 1 or 9. Choose the smallest rated speed that can handle either outcome. The program must also report feasible settings at specified times. For this public input, one optimal plan is to reach setting 5 at second 3, then move at speed 4/3 toward the announced target.
+
+```mermaid
+flowchart LR
+    S["0 s · Start at 4"] --> M["3 s · Reach 5 before knowing the target"]
+    M -->|Target 1| L["6 s · Reach 1"]
+    M -->|Target 9| R["6 s · Reach 9"]
+    classDef start fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef target fill:#dcfce7,stroke:#15803d,color:#14532d
+    class S,M start
+    class L,R target
+```
+
+公开样例 F-L3 中，执行器从位置 4 出发，在第 3 秒才得知目标是 1 还是 9。程序要计算能应付两个目标的最低额定速率，还要报告指定时刻的可行设置。上图展示公开样例的一条最优方案。[题面](F-L3/task.md) · [输入](F-L3/input.json) · [示例代码](example/solve_F_L3.py)
+
+## Why it matters · 为什么值得测
+
+Engineering workflows need results that can be recomputed when loads, inputs, or constraints change. StructExec runs the submitted Python program on separate cases and checks its outputs. It reports first and final submissions, so researchers can see both initial reliability and what a model repairs after one public run. In the F-L3 pilot, models could find the correct minimum speed and still omit feasible settings. That difference matters when the output is used to choose an engineering action.
+
+工程分析经常需要随荷载、输入和约束变化重新计算。StructExec 用独立工况运行模型提交的程序，并记录首稿与一次公开运行反馈后的终稿。首测中，模型有时能算对最低速率，却漏掉可行设置。这类漏解会影响后续能选用的方案，也说明为什么要同时评估数值结果与解集完整性。
+
+## Quick start · 快速开始
 
 在解压后的根目录运行下列命令。需 Python 3.12。这个示例只用标准库，无需 GPU、第三方库或 API 密钥。评分器只评 F-L3 的公开输入，正式隐藏成绩由五个独立输入计算。
 
