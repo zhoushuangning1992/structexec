@@ -14,22 +14,14 @@ StructExec：结构分析可执行评测基准
 
 **A-L1 · 用不完整测量记录复核空间梁架。** 已知三个固定节点，另外三个节点各有两个可能位置。图中画出两种候选几何。给结构施加试探荷载后，要用实测位移筛选出相容的装配，再换一个使用工况找出弯矩最大的梁端。[查看题面](A-L1/task.md) · [公开输入](A-L1/input.json)
 
-### Design example · 结构调平设计
+### L4 example · 高难度网壳失稳分析
 
-In the public **F-L3** example, an actuator starts at setting 4. It has six seconds to reach a target, but only learns at second 3 whether the target is 1 or 9. Choose the smallest rated speed that can handle either outcome. The program must also report feasible settings at specified times. For this public input, one optimal plan is to reach setting 5 at second 3, then move at speed 4/3 toward the announced target.
+![A shallow triangular shell with vertical guides, rim members, fixed anchors, and vertical loads](assets/c-l4-shallow-shell.png)
 
-```mermaid
-flowchart LR
-    S["0 s · Start at 4"] --> M["3 s · Reach 5 before knowing the target"]
-    M -->|Target 1| L["6 s · Reach 1"]
-    M -->|Target 9| R["6 s · Reach 9"]
-    classDef start fill:#dbeafe,stroke:#2563eb,color:#172554
-    classDef target fill:#dcfce7,stroke:#15803d,color:#14532d
-    class S,M start
-    class L,R target
-```
+**C-L4 · Find all critical states of a shallow shell.** Three active nodes move only along vertical guides. Each node is tied to fixed anchors by tensile or compressive spokes, and the three active nodes are connected by rim members. The program must find every equilibrium state in a load window, identify loads where the tangent stiffness becomes singular, count the distinct singular configurations, and report how many equilibrium and stable configurations exist in each interval between critical loads. This is a finite-displacement equilibrium and bifurcation problem.
 
-公开样例 F-L3 中，执行器从位置 4 出发，在第 3 秒才得知目标是 1 还是 9。程序要计算能够应对两种目标的最低额定速率，还要报告指定时刻的可行设置。上图展示了公开样例的一条最优方案。[题面](F-L3/task.md) · [输入](F-L3/input.json) · [示例代码](example/solve_F_L3.py)
+**C-L4 · 列出三角形网壳顶区的全部失稳状态。** 三个活动节点只能沿竖直导轨移动，节点由可拉压的辐条连接到固定锚点，活动节点之间再由边缘杆连接。程序要在给定荷载区间内找出全部平衡状态，识别切线刚度奇异的临界荷载，统计不同奇异位形，并报告每个临界荷载区间内的平衡位形数和稳定位形数。[查看题面](C-L4/task.md) · [公开输入](C-L4/input.json)
+
 
 ## Why this benchmark matters · 评测意义
 
