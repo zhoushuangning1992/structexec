@@ -1,9 +1,12 @@
-# 空间杆系可执行评测 · v0.1.0
-# Executable Benchmark for Spatial Bar Structures
+# StructExec: A Benchmark for Executable Structural Analysis
+
+StructExec：结构工程可执行评测基准
+
+首版范围为面向空间桁架分析与结构决策的可执行评测。
 
 首版包含 24 道中文程序题，分为几何建模、静力施工、非线性稳定、动力、反演和设计六个方向，每方向四道。每个题目目录含题面和一个公开输入。请先阅读 [统一运行协议](ENVIRONMENT.md) 和 [首测技术报告](TECHNICAL-REPORT.md)。
 
-This release contains 24 executable tasks in Chinese. The six areas are spatial modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and engineering design. Each task directory includes a specification and one public input. The current levels were calibrated during development.
+This release contains 24 executable tasks for spatial truss analysis and structural decision-making. The six areas are spatial modeling, statics and construction, nonlinear stability, dynamics, inverse problems, and engineering design. Each task directory includes a specification and one public input. The current levels were calibrated during development.
 
 ## 跑通公开样例 · Run the public example
 
